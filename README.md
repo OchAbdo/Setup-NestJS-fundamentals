@@ -30,7 +30,7 @@ $ docker run -p 3000:3000 app-nest
 ```
 
 ### Available endpoints
-chatbot endpoints : 
+endpoint : 
 ``` 
 GET /health
 ```
